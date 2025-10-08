@@ -89,38 +89,6 @@ body {
 }
 
 /* Hero Section */
-/* .hero {
-  text-align: center;
-  padding: 4rem 0;
-}
-
-.hero h2 {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-
-.highlight {
-  background: #e5e2ff;
-  color: #3a2cb5;
-  padding: 0.3rem 0.6rem;
-  border-radius: 10px;
-}
-
-.hero p {
-  max-width: 600px;
-  margin: 0.5rem auto 2rem;
-  color: #555;
-}
-
-.hero-buttons {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  margin-bottom: 3rem;
-} */
-
-/* Hero Section */
 .hero {
   text-align: center;
   padding: 6rem 0 4rem;
@@ -285,31 +253,132 @@ body {
   box-shadow: 0 5px 20px rgba(0,0,0,0.1);
 }
 
-/* How It Works */
-.how {
-  padding: 4rem 0;
-  background: #fafafa;
+/* How Afya Works Section */
+.how-afya-works {
+  padding: 6rem 2rem;
   text-align: center;
+  background: #fff;
 }
 
-.cards {
+.how-afya-works h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.how-afya-works h2 span {
+  color: #9a6bff;
+}
+
+.how-afya-works .subtitle {
+  color: #555;
+  margin-bottom: 3rem;
+  font-size: 1rem;
+}
+
+/* 2x2 Grid Layout */
+.work-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.5rem;
-  margin-top: 2rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 5000px;
+  margin: 0 auto;
 }
 
-.card {
-  background: #f9f9ff;
-  padding: 1.5rem;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+/* Individual Card Styles */
+.work-card {
+  background: linear-gradient(to bottom, #f2f6ff, #e9f0ff);
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  padding: 2.5rem 2rem;
+  text-align: left;
+  height: 250px;
+  position: relative;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+.work-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Floating Search Bar (top-left card) */
+.search-bar {
+  position: absolute;
+  top: 1.8rem;
+  left: 1.8rem;
+  right: 1.8rem;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+.search-bar span {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 0.9rem;
+  color: #666;
+  background: transparent;
+}
+
+/* Card Text */
+.card-text {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  right: 2rem;
+}
+
+.card-text h3 {
+  font-size: 1.1rem;
+  color: #111;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.card-text p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-card {
+    height: auto;
+    padding: 2rem 1.5rem;
+  }
+
+  .card-text {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .search-bar {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin-bottom: 1rem;
+  }
 }
 
 /* Footer */
